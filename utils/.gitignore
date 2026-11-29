@@ -1,0 +1,6 @@
+# Generated outputs
+*.gcode
+*.preview.pdf
+
+# Compiled binaries
+material_test
