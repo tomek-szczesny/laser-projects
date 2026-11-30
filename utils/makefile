@@ -7,8 +7,8 @@ BINS = $(SRCS:.c=)
 .PHONY: all clean
 
 all: $(BINS)
-	./material_test
-	./process_material_test.sh material_test.gcode
+	./material_cut_test
+	./process_material_cut_test.sh material_cut_test.gcode
 
 %: %.c
 	$(CC) $(CFLAGS) -o $@ $<

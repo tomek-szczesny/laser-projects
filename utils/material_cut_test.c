@@ -14,7 +14,7 @@ int main(void) {
     const int s = 1000;      // max power
     const double pitch = len / (n - 1); // line spacing (mm)
 
-    const char *outname = "material_test.gcode";
+    const char *outname = "material_cut_test.gcode";
     FILE *f = fopen(outname, "w");
     if (!f) {
         perror(outname);
