@@ -9,6 +9,8 @@ BINS = $(SRCS:.c=)
 all: $(BINS)
 	./material_cut_test
 	./process_material_cut_test.sh material_cut_test.gcode
+	./material_engrave_test
+	./process_material_engrave_test.sh material_engrave_test.gcode
 
 %: %.c
 	$(CC) $(CFLAGS) -o $@ $<
