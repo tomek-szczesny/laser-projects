@@ -12,19 +12,19 @@
 
 static inline float deg2rad(float d) { return d * (float)M_PI / 180.0f; }
 
-static const stitch_style_t S = { .hole_d = 1.4f, .pitch = 4.0f, .inset = 4.0f };
+static const stitch_style_t S = { .hole_d = 1.0f, .pitch = 3.0f, .inset = 3.0f };
 
 typedef struct { float x, y; } Vec2;
 
 int main(void) {
     // --- constants ---
-    const int   N       = 7;
-    const float r_top   = 100.0f;
-    const float r_bot   = 30.0f;
-    const float fi_top  = 40.0f;  // rim latitude (deg)
-    const float d_holes = 5.0f;   // drawstring hole diameter (mm)
-    const float seg_deg = 360.0f / (float)N;
+    const int   N       = 6;
+    const float r_top   = 80.0f;
+    const float r_bot   = 50.0f;
+    const float fi_top  = 30.0f;  // rim latitude (deg)
+    const float d_holes = 6.0f;   // drawstring hole diameter (mm)
 
+    const float seg_deg = 360.0f / (float)N;
     const float fi_top_r = deg2rad(fi_top);
     const float fi_bot_r = acosf(r_bot / r_top * cosf(fi_top_r)); // derived from r_bot,r_top,fi_top
     const float fi_bot   = fi_bot_r * 180.0f / (float)M_PI;
