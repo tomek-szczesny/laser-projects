@@ -18,10 +18,10 @@ typedef struct { float x, y; } Vec2;
 
 int main(void) {
     // --- constants ---
-    const int   N       = 6;
-    const float r_top   = 80.0f;
+    const int   N       = 8;
+    const float r_top   = 90.0f;
     const float r_bot   = 50.0f;
-    const float fi_top  = 30.0f;  // rim latitude (deg)
+    const float fi_top  = 25.0f;  // rim latitude (deg)
     const float d_holes = 6.0f;   // drawstring hole diameter (mm)
 
     const float seg_deg = 360.0f / (float)N;

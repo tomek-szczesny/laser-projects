@@ -24,8 +24,9 @@ outfile="${dirbase}/${outname}"
 
 # The processing chain of commands
 # 2mm leather: f=220 x4; Two glued thin leathers: f=400 x5;
-cat $1 | la_svg2g -s 1000 -f 220 | la_dedup | la_pos -x 50 -y 50 | \
-    la_opt | la_dup -n 4 > $TEMP1
+# 1x thin leather: f=1000 x2
+cat $1 | la_svg2g -s 1000 -f 1000 | la_dedup | la_dup -n 2 | la_pos -x 50 -y 50 | \
+    la_opt > $TEMP1
 
 #cat $1 | la_svg2g -s 1000 -f 220 | \
 #    timeout -s INT 15s la_opt  > $TEMP1
