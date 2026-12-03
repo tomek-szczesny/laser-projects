@@ -3,8 +3,8 @@
 
 int main(void) {
     // Columns: power (S), rows: speed (F)
-    const int powers[] = { 300, 500, 700, 900, 1000 };
-    const int speeds[] = { 1000, 2000, 3000 };
+    const int powers[] = { 220, 330, 470, 680, 1000 };
+    const int speeds[] = { 1000, 1500, 2200, 3300, 4700, 6800 };
     const int cols = (int)(sizeof(powers) / sizeof(powers[0]));
     const int rows = (int)(sizeof(speeds) / sizeof(speeds[0]));
 

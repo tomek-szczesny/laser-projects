@@ -2,9 +2,9 @@
 #include <stdlib.h>
 
 int main(void) {
-    // E12 feed rates in 100-1000 range (mm/min)
     const int feeds[] = {
-        100, 120, 150, 180, 220, 270, 330, 390, 470, 560, 680, 820, 1000
+        // Feed rates (mm/min)
+        220, 270, 330, 390, 470, 560, 680, 820, 1000, 1200, 1500, 1800
     };
     const int n = (int)(sizeof(feeds) / sizeof(feeds[0]));
 
